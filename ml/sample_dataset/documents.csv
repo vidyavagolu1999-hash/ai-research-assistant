@@ -1,0 +1,64 @@
+text,category
+"This paper presents a novel deep neural network architecture for image classification using convolutional layers and residual connections.",Computer Vision
+"We propose a real-time object detection framework leveraging YOLO and feature pyramid networks for multi-scale detection.",Computer Vision
+"Our approach uses semantic segmentation with encoder-decoder architectures to identify objects at pixel level in medical scans.",Computer Vision
+"A comparative study of image super-resolution techniques using generative adversarial networks for satellite imagery.",Computer Vision
+"This work explores facial recognition accuracy improvements through data augmentation and transfer learning on CNNs.",Computer Vision
+"We introduce a transformer-based language model fine-tuned for extractive question answering on domain-specific corpora.",Natural Language Processing
+"This paper investigates named entity recognition performance across low-resource languages using multilingual BERT.",Natural Language Processing
+"A study on sentiment analysis of customer reviews using LSTM networks and attention mechanisms.",Natural Language Processing
+"We present a text summarization pipeline combining extractive and abstractive methods with pretrained transformers.",Natural Language Processing
+"This research proposes a machine translation system improving BLEU scores using back-translation and data augmentation.",Natural Language Processing
+"We propose a gradient boosting ensemble for predicting customer churn using structured tabular features.",Machine Learning
+"This paper compares regularization techniques including L1, L2, and dropout for reducing overfitting in deep networks.",Machine Learning
+"A study on hyperparameter optimization using Bayesian methods and random search for classification tasks.",Machine Learning
+"We introduce a feature selection algorithm based on mutual information for high-dimensional genomic datasets.",Machine Learning
+"This work benchmarks supervised learning algorithms including random forests, SVM, and XGBoost on financial fraud detection.",Machine Learning
+"We present an autonomous navigation system for mobile robots using reinforcement learning and SLAM.",Robotics
+"This paper proposes a robotic arm control strategy using inverse kinematics and neural network controllers.",Robotics
+"A study on swarm robotics coordination algorithms for warehouse automation and logistics.",Robotics
+"We introduce a bipedal locomotion controller trained via deep reinforcement learning in simulated environments.",Robotics
+"This research explores human-robot collaboration safety protocols using sensor fusion and force feedback.",Robotics
+"We propose an intrusion detection system using deep learning to identify network anomalies in real time.",Cyber Security
+"This paper analyzes malware classification techniques using static and dynamic analysis combined with CNNs.",Cyber Security
+"A study on phishing website detection using URL features and gradient boosted decision trees.",Cyber Security
+"We present a zero-trust architecture framework for securing microservices in distributed enterprise systems.",Cyber Security
+"This research investigates ransomware behavior detection using system call sequences and LSTM models.",Cyber Security
+"We propose an auto-scaling strategy for containerized workloads on Kubernetes clusters to optimize cost and latency.",Cloud Computing
+"This paper evaluates serverless computing performance for data processing pipelines on major cloud providers.",Cloud Computing
+"A study on multi-cloud resource orchestration and workload migration strategies for high availability.",Cloud Computing
+"We introduce a cost optimization model for cloud storage tiering based on data access patterns.",Cloud Computing
+"This research explores container security best practices and vulnerability scanning in CI/CD pipelines.",Cloud Computing
+"We present a general survey of artificial intelligence techniques applied across healthcare, finance, and manufacturing.",Artificial Intelligence
+"This paper discusses ethical considerations and bias mitigation strategies in AI decision-making systems.",Artificial Intelligence
+"A study on explainable AI methods including SHAP and LIME for interpreting black-box model predictions.",Artificial Intelligence
+"We propose a knowledge graph reasoning framework combining symbolic AI with neural embeddings.",Artificial Intelligence
+"This research surveys the evolution of AI agents and their applications in autonomous decision-making.",Artificial Intelligence
+"This paper introduces a lightweight vision transformer architecture optimized for edge device image classification tasks.",Computer Vision
+"We study optical character recognition accuracy improvements using attention-based sequence models on scanned documents.",Computer Vision
+"A benchmark study of pose estimation algorithms for human activity recognition in video surveillance systems.",Computer Vision
+"This research proposes an anomaly detection method for industrial defect inspection using autoencoders on image data.",Computer Vision
+"We introduce a dialogue generation system fine-tuned with reinforcement learning from human feedback for customer support.",Natural Language Processing
+"This paper examines part-of-speech tagging accuracy across dialects using contextual word embeddings.",Natural Language Processing
+"A study on document classification pipelines combining TF-IDF features with deep neural classifiers.",Natural Language Processing
+"We propose a coreference resolution model leveraging transformer attention to improve long-document comprehension.",Natural Language Processing
+"This paper benchmarks unsupervised clustering algorithms including k-means and DBSCAN on customer segmentation data.",Machine Learning
+"We propose a time-series forecasting model combining gradient boosting with feature engineering for demand prediction.",Machine Learning
+"A study comparing model interpretability techniques for tree-based ensembles in credit risk scoring.",Machine Learning
+"This research explores active learning strategies to reduce labelling cost in supervised classification pipelines.",Machine Learning
+"We present a drone swarm coordination algorithm using distributed consensus for search and rescue missions.",Robotics
+"This paper proposes a robotic grasping strategy using vision-guided reinforcement learning for warehouse picking.",Robotics
+"A study on legged robot locomotion stability using model predictive control and sensor fusion.",Robotics
+"We introduce a collaborative multi-robot mapping system using SLAM and shared occupancy grids.",Robotics
+"We propose a blockchain-based access control model to mitigate insider threats in enterprise cloud systems.",Cyber Security
+"This paper analyzes DDoS attack detection using traffic flow features and ensemble classifiers.",Cyber Security
+"A study on secure federated learning protocols to protect user data privacy during distributed model training.",Cyber Security
+"We introduce a vulnerability scanning tool leveraging static code analysis and machine learning to flag risky code paths.",Cyber Security
+"This paper evaluates load balancing strategies for distributed microservices deployed on Kubernetes across regions.",Cloud Computing
+"We propose a cloud-native disaster recovery architecture with automated failover for high-availability systems.",Cloud Computing
+"A study on edge-cloud hybrid computing architectures for latency-sensitive IoT applications.",Cloud Computing
+"This research investigates serverless cold-start optimization techniques for function-as-a-service platforms.",Cloud Computing
+"We present a reinforcement learning framework for multi-agent negotiation and resource allocation in AI systems.",Artificial Intelligence
+"This paper surveys foundation models and their downstream adaptation techniques across multiple domains.",Artificial Intelligence
+"A study on AI alignment techniques to ensure model behavior matches intended human objectives.",Artificial Intelligence
+"We introduce a neuro-symbolic reasoning framework combining logic rules with deep learning for interpretable decisions.",Artificial Intelligence

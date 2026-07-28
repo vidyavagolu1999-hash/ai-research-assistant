@@ -1,0 +1,176 @@
+{
+  "info": {
+    "name": "AI Research & Knowledge Assistant",
+    "description": "REST API for document intelligence, semantic search, RAG QA, comparison, summarization, and TensorFlow document classification.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    { "key": "base_url", "value": "http://localhost:8000/api/v1" },
+    { "key": "document_id", "value": "" },
+    { "key": "document_id_2", "value": "" },
+    { "key": "session_id", "value": "" }
+  ],
+  "item": [
+    {
+      "name": "Health",
+      "request": { "method": "GET", "url": "http://localhost:8000/health" }
+    },
+    {
+      "name": "Documents",
+      "item": [
+        {
+          "name": "Upload Document",
+          "request": {
+            "method": "POST",
+            "url": "{{base_url}}/documents/upload",
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                { "key": "file", "type": "file", "src": "" }
+              ]
+            }
+          }
+        },
+        {
+          "name": "List Documents",
+          "request": { "method": "GET", "url": "{{base_url}}/documents" }
+        },
+        {
+          "name": "Get Document",
+          "request": { "method": "GET", "url": "{{base_url}}/documents/{{document_id}}" }
+        },
+        {
+          "name": "Reprocess Document",
+          "request": { "method": "POST", "url": "{{base_url}}/documents/{{document_id}}/reprocess" }
+        },
+        {
+          "name": "Delete Document",
+          "request": { "method": "DELETE", "url": "{{base_url}}/documents/{{document_id}}" }
+        }
+      ]
+    },
+    {
+      "name": "Search",
+      "item": [
+        {
+          "name": "Semantic Search",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "url": "{{base_url}}/search",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"query\": \"what evaluation metrics were used\",\n  \"mode\": \"semantic\",\n  \"top_k\": 5\n}"
+            }
+          }
+        },
+        {
+          "name": "Keyword Search",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "url": "{{base_url}}/search",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"query\": \"BM25 hybrid retrieval\",\n  \"mode\": \"keyword\",\n  \"top_k\": 5\n}"
+            }
+          }
+        },
+        {
+          "name": "Hybrid Search",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "url": "{{base_url}}/search",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"query\": \"limitations of the approach\",\n  \"mode\": \"hybrid\",\n  \"top_k\": 5\n}"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Question Answering",
+      "item": [
+        {
+          "name": "Ask Question",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "url": "{{base_url}}/qa/ask",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"question\": \"What is the main contribution of this paper?\",\n  \"search_mode\": \"hybrid\",\n  \"session_id\": \"{{session_id}}\"\n}"
+            }
+          }
+        },
+        {
+          "name": "Follow-up (coreference: 'its limitations')",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "url": "{{base_url}}/qa/ask",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"question\": \"What are its limitations?\",\n  \"search_mode\": \"hybrid\",\n  \"session_id\": \"{{session_id}}\"\n}"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Compare Documents",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "url": "{{base_url}}/compare",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"document_ids\": [\"{{document_id}}\", \"{{document_id_2}}\"],\n  \"aspect\": \"methodology\"\n}"
+        }
+      }
+    },
+    {
+      "name": "Summarize Document",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "url": "{{base_url}}/summarize",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"document_id\": \"{{document_id}}\"\n}"
+        }
+      }
+    },
+    {
+      "name": "Classification",
+      "item": [
+        {
+          "name": "Classify Raw Text",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "url": "{{base_url}}/classify/text",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"text\": \"This paper proposes a convolutional neural network for image segmentation.\"\n}"
+            }
+          }
+        },
+        {
+          "name": "Classify Uploaded Document",
+          "request": { "method": "POST", "url": "{{base_url}}/classify/document/{{document_id}}" }
+        }
+      ]
+    },
+    {
+      "name": "Chat Session",
+      "request": { "method": "POST", "url": "{{base_url}}/chat/session" }
+    },
+    {
+      "name": "Analytics",
+      "request": { "method": "GET", "url": "{{base_url}}/analytics" }
+    }
+  ]
+}
